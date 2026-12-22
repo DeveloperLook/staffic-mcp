@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "staffic": {
+      "type": "http",
+      "url": "https://app.staffic.io/backend/api/v1/mcp"
+    }
+  }
+}
